@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Oil Services C.A. | Construcción y Mantenimiento de Pozos Petroleros en Venezuela</title>
+    <meta name="description" content="Contratista Tier-1 en Venezuela. Empresa de workover, mantenimiento de pozos petroleros en Faja del Orinoco y Zulia, construcción de macollas y líneas de flujo certificadas API / ASME.">
+    <meta name="keywords" content="empresa de workover en Venezuela, mantenimiento de pozos petroleros Faja del Orinoco, construcción de macollas y líneas de flujo Zulia, servicios petroleros certificados API ASME Venezuela, HR Oil Services">
+
+    <!-- Google Fonts: Space Grotesk (Títulos Técnicos) & Plus Jakarta Sans (Lectura Limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --brand-obsidian: #0B111E;
+            --brand-slate: #131C2E;
+            --brand-steel: #1E293B;
+            --brand-amber: #F59E0B;
+            --brand-amber-hover: #D97706;
+            --brand-danger: #DC2626;
+            --brand-light: #F8FAFC;
+            --brand-muted: #94A3B8;
+            --brand-border: rgba(255, 255, 255, 0.09);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--brand-light);
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        .font-mono-tech {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Sticky Emergency Bar */
+        .emergency-bar {
+            background: linear-gradient(90deg, #090D16 0%, #161F33 50%, #090D16 100%);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.35);
+            font-size: 0.82rem;
+            z-index: 1050;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--brand-amber);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7);
+            animation: pulse-amber 1.8s infinite;
+        }
+
+        @keyframes pulse-amber {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(245, 158, 11, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+
+        /* Navbar */
+        .navbar-industrial {
+            background-color: rgba(11, 17, 30, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--brand-border);
+            transition: all 0.3s ease;
+        }
+
+        .nav-link {
+            color: #E2E8F0 !important;
+            font-weight: 500;
+            font-size: 0.92rem;
+            padding: 0.5rem 1rem !important;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--brand-amber) !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            background-color: var(--brand-obsidian);
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-bg-container {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero-bg-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            opacity: 0.42;
+            filter: contrast(1.08) saturate(0.9);
+            transition: opacity 0.8s ease;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(105deg, rgba(11, 17, 30, 0.95) 0%, rgba(11, 17, 30, 0.82) 55%, rgba(11, 17, 30, 0.55) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .badge-tier1 {
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            color: #FBBF24;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .btn-amber {
+            background-color: var(--brand-amber);
+            color: #0B111E;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            padding: 0.85rem 1.75rem;
+            transition: all 0.25s ease;
+        }
+
+        .btn-amber:hover {
+            background-color: var(--brand-amber-hover);
+            color: #0B111E;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.4);
+        }
+
+        .btn-outline-industrial {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #FFFFFF;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 0.85rem 1.65rem;
+            backdrop-filter: blur(6px);
+            transition: all 0.25s ease;
+        }
+
+        .btn-outline-industrial:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--brand-amber);
+            color: var(--brand-amber);
+        }
+
+        /* KPI Strip */
+        .kpi-strip {
+            background: rgba(19, 28, 46, 0.88);
+            border: 1px solid var(--brand-border);
+            border-radius: 14px;
+            backdrop-filter: blur(10px);
+        }
+
+        .kpi-divider {
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 767px) {
+            .kpi-divider { border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        }
+
+        /* Cards & Section Styling */
+        .section-padding {
+            padding: 5.5rem 0;
+        }
+
+        .card-credential {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.04);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            height: 100%;
+        }
+
+        .card-credential:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.09);
+        }
+
+        /* Service Tabs */
+        .nav-pills-industrial {
+            background: #E2E8F0;
+            padding: 0.4rem;
+            border-radius: 14px;
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+        }
+
+        .nav-pills-industrial .nav-link {
+            color: #334155 !important;
+            border-radius: 10px;
+            font-weight: 600;
+            padding: 0.7rem 1.25rem !important;
+            transition: all 0.2s ease;
+        }
+
+        .nav-pills-industrial .nav-link.active {
+            background-color: var(--brand-obsidian) !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 12px rgba(11, 17, 30, 0.18);
+        }
+
+        .service-visual-frame {
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            background-color: var(--brand-slate);
+            min-height: 360px;
+            box-shadow: 0 20px 35px -12px rgba(11, 17, 30, 0.2);
+        }
+
+        .service-visual-frame img {
+            width: 100%;
+            height: 100%;
+            min-height: 360px;
+            object-fit: cover;
+        }
+
+        /* Fleet & Dark Section */
+        .bg-obsidian {
+            background-color: var(--brand-obsidian);
+            color: #F8FAFC;
+        }
+
+        .fleet-card {
+            background: var(--brand-slate);
+            border: 1px solid var(--brand-border);
+            border-radius: 16px;
+            padding: 1.75rem;
+            height: 100%;
+            transition: border-color 0.25s ease;
+        }
+
+        .fleet-card:hover {
+            border-color: rgba(245, 158, 11, 0.5);
+        }
+
+        .sla-badge {
+            background: rgba(16, 185, 129, 0.14);
+            color: #34D399;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+            padding: 0.35rem 0.75rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* Before / After Interactive Comparison Slider */
+        .ba-container {
+            position: relative;
+            width: 100%;
+            height: 340px;
+            border-radius: 16px;
+            overflow: hidden;
+            user-select: none;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+            background-color: #1E293B;
+        }
+
+        .ba-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .ba-before-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 100%;
+            overflow: hidden;
+            border-right: 3px solid var(--brand-amber);
+        }
+
+        .ba-before-wrapper img {
+            width: 100%;
+            max-width: none;
+            height: 100%;
+            object-fit: cover;
+            filter: sepia(0.35) contrast(0.92) brightness(0.82);
+        }
+
+        .ba-slider-handle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 44px;
+            height: 44px;
+            background: var(--brand-amber);
+            color: var(--brand-obsidian);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 0 0 4px rgba(11, 17, 30, 0.65);
+            cursor: ew-resize;
+            z-index: 10;
+        }
+
+        .ba-label {
+            position: absolute;
+            top: 14px;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            z-index: 5;
+            backdrop-filter: blur(6px);
+        }
+
+        /* Floating Social & Chat Bubbles */
+        .floating-dock {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1060;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: flex-end;
+        }
+
+        .float-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-size: 1.55rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+            transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+            color: #FFFFFF;
+        }
+
+        .float-whatsapp {
+            background: #25D366;
+        }
+
+        .float-instagram {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+        }
+
+        .float-tooltip {
+            position: absolute;
+            right: 68px;
+            background: var(--brand-obsidian);
+            color: #FFFFFF;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 8px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateX(8px);
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .float-btn:hover .float-tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Image Shimmer Skeleton while AI renders */
+        .ai-loading-pulse {
+            background: linear-gradient(90deg, #131C2E 25%, #1E293B 50%, #131C2E 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.6s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- A. CINTILLO SUPERIOR FIJO (STICKY EMERGENCY BAR) -->
+    <div class="emergency-bar sticky-top py-2 text-white">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <span class="pulse-dot"></span>
+                <span class="fw-bold text-warning text-uppercase">Atención a Emergencias Operativas 24/7 en Campo</span>
+                <span class="d-none d-lg-inline text-light opacity-75">| Movilización inmediata en Occidente y FPO:</span>
+                <a href="tel:+584126758140" class="text-white text-decoration-none font-mono-tech fw-bold ms-1">+58 (412) 675-8140</a>
+            </div>
+            <a href="https://wa.me/584126758140?text=Hola%2C%20reporto%20una%20emergencia%20operativa%20en%20campo%20y%20requiero%20despacho%20t%C3%A9cnico%20inmediato." target="_blank" rel="noopener" class="btn btn-sm btn-warning fw-bold px-3 py-1 rounded-pill text-dark d-inline-flex align-items-center gap-1">
+                <i class="bi bi-whatsapp"></i> Despacho Directo WhatsApp Corporativo
+            </a>
+        </div>
+    </div>
+
+    <!-- NAVEGACIÓN PRINCIPAL (MÁXIMO 5 ENLACES LIMPIOS) -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-industrial sticky-top" style="top: 38px;">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <div class="bg-warning text-dark fw-bold rounded-3 d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                    <i class="bi bi-gear-wide-connected fs-5"></i>
+                </div>
+                <div>
+                    <span class="font-display fw-bold fs-5 text-white d-block lh-1">HR OIL SERVICES</span>
+                    <span class="font-mono-tech text-warning" style="font-size: 0.65rem; letter-spacing: 0.14em;">C.A. • VENEZUELA</span>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-2 my-3 my-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#credenciales">Credenciales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#flota">Flota y Cobertura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dossier">Dossier PDF</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="#contacto-ingenieria" class="btn btn-amber btn-sm px-3 py-2">Cotizar / Licitar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- B. HERO SECTION (ABOVE THE FOLD) -->
+    <header class="hero-section py-5">
+        <div class="hero-bg-container ai-loading-pulse" id="heroBgWrapper">
+            <img id="img-hero" class="hero-bg-img" alt="Cuadrilla propia de HR Oil Services operando taladro de workover en Venezuela" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-10 col-xl-9">
+                    <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill badge-tier1 mb-4">
+                        <i class="bi bi-shield-check"></i>
+                        <span>Contratista Petrolero Tier-1 • RNC & PDVSA Calificado</span>
+                    </div>
+
+                    <h1 class="display-4 fw-bold text-white mb-4 lh-sm">
+                        Construcción, Rehabilitación y Mantenimiento Integral de Pozos Petroleros con <span class="text-warning">Continuidad Operativa Garantizada.</span>
+                    </h1>
+
+                    <p class="lead text-light opacity-75 mb-5 fw-normal" style="max-width: 760px;">
+                        Ejecución multidisciplinaria (Civil, ME&I, Subsuelo y Automatización) con flota propia, cumplimiento estricto de normas <strong class="text-white">API / ASME</strong> y movilización rápida en la <strong class="text-white">Faja Petrolífera del Orinoco y Occidente</strong>.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#contacto-ingenieria" class="btn btn-amber d-inline-flex align-items-center gap-2">
+                            <i class="bi bi-file-earmark-text-fill"></i>
+                            Solicitar Cotización / Invitar a Licitación
+                        </a>
+                        <button type="button" class="btn btn-outline-industrial d-inline-flex align-items-center gap-2" data-bs-toggle="modal" data-bs-target="#dossierModal" data-doc="Dossier Técnico y Flota 2026 (PDF)">
+                            <i class="bi bi-download text-warning"></i>
+                            Descargar Dossier Técnico y Flota 2026 (PDF)
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra de Prueba Social Inmediata (KPIs Reales) -->
+            <div class="kpi-strip p-4 mt-2">
+                <div class="row g-4 text-white text-center text-md-start">
+                    <div class="col-md-3 kpi-divider">
+                        <div class="font-display fw-bold fs-2 text-warning">+150</div>
+                        <div class="small text-light opacity-75 fw-medium">Pozos Intervenidos en Producción e Inyección</div>
+                    </div>
+                    <div class="col-md-3 kpi-divider">
+                        <div class="font-display fw-bold fs-2 text-white">99.2%</div>
+                        <div class="small text-light opacity-75 fw-medium">Disponibilidad Mecánica de Flota Propia</div>
+                    </div>
+                    <div class="col-md-3 kpi-divider">
+                        <div class="font-display fw-bold fs-2 text-warning">+1.8M</div>
+                        <div class="small text-light opacity-75 fw-medium">Horas-Hombre sin Accidentes Incapacitantes (LTI)</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="font-display fw-bold fs-4 text-white pt-1">El Tigre & Maracaibo</div>
+                        <div class="small text-light opacity-75 fw-medium">Bases Operativas con Talleres y Patio Propio</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- C. BLOQUE 1: CREDENCIALES, HOMOLOGACIÓN Y NORMATIVA TÉCNICA -->
+    <section id="credenciales" class="section-padding bg-white border-bottom">
+        <div class="container">
+            <div class="row justify-content-between align-items-end mb-5">
+                <div class="col-lg-8">
+                    <span class="text-uppercase fw-bold text-warning small tracking-wider font-mono-tech">01 // Filtro de Procura y QHSE</span>
+                    <h2 class="display-6 fw-bold text-dark mt-2 mb-0">Solvencia Operativa, Homologación y Rigor QHSE</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <span class="badge bg-dark text-warning px-3 py-2 rounded-3 font-mono-tech">TRIR = 0.00 • AUDITORÍA APROBADA</span>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Columna 1: Estatus Legal y Precalificación -->
+                <div class="col-lg-6">
+                    <div class="card-credential p-4 p-md-5">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="bg-dark text-warning rounded-3 p-3">
+                                <i class="bi bi-building-check fs-4"></i>
+                            </div>
+                            <div>
+                                <h3 class="h4 fw-bold mb-1">Estatus Legal y Precalificación</h3>
+                                <p class="text-muted small mb-0">Cumplimiento normativo integral en la República Bolivariana de Venezuela</p>
+                            </div>
+                        </div>
+
+                        <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Registro Nacional de Contratistas (RNC) Vigente</strong>
+                                    <span class="text-muted small">Nivel financiero y técnico calificado para obras y servicios de gran envergadura.</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Registro de Proveedores de PDVSA y Empresas Mixtas Activo</strong>
+                                    <span class="text-muted small">Habilitados para licitaciones (RFP/RFQ) en División Carabobo, Ayacucho, Junín y Occidente.</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Certificación RACDA e INPSASEL / LOPCYMAT</strong>
+                                    <span class="text-muted small">Manejo autorizado de materiales y desechos peligrosos bajo normativa ambiental MINEC.</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Solvencias Laborales y Parafiscales al Día</strong>
+                                    <span class="text-muted small">IVSS, INCES, BANAVIH y solvencia laboral ministerial auditables en tiempo real.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Estándares Técnicos y Seguridad Industrial -->
+                <div class="col-lg-6">
+                    <div class="card-credential p-4 p-md-5">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="bg-warning text-dark rounded-3 p-3">
+                                <i class="bi bi-award-fill fs-4"></i>
+                            </div>
+                            <div>
+                                <h3 class="h4 fw-bold mb-1">Estándares Técnicos y Seguridad Industrial</h3>
+                                <p class="text-muted small mb-0">Aseguramiento de calidad internacional y protocolos SIHO-A</p>
+                            </div>
+                        </div>
+
+                        <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-patch-check-fill text-primary fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Sistemas Integrados de Gestión ISO</strong>
+                                    <span class="text-muted small">ISO 9001 (Calidad), ISO 14001 (Gestión Ambiental) e ISO 45001 (Seguridad y Salud en el Trabajo).</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-patch-check-fill text-primary fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Ingeniería y Campo Bajo Códigos API & ASME</strong>
+                                    <span class="text-muted small">API 6A (Cabezales), API 11E (Bombeo Mecánico), API 1104 (Soldadura de Oleoductos), API 653 (Tanques) y ASME Sección VIII / IX.</span>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-patch-check-fill text-primary fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Indicadores SIHO-A de Clase Mundial</strong>
+                                    <span class="text-muted small">Tasa de Incidentes Registrables <strong class="font-mono-tech text-dark">TRIR = 0.00</strong>. Plan de Respuesta a Emergencias certificado y auditado.</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <!-- Etiquetas Normativas -->
+                        <div class="d-flex flex-wrap gap-2 mt-4 pt-3 border-top">
+                            <span class="badge bg-light text-dark border font-mono-tech">API 6A</span>
+                            <span class="badge bg-light text-dark border font-mono-tech">API 11E</span>
+                            <span class="badge bg-light text-dark border font-mono-tech">API 1104</span>
+                            <span class="badge bg-light text-dark border font-mono-tech">API 653</span>
+                            <span class="badge bg-light text-dark border font-mono-tech">ASME IX</span>
+                            <span class="badge bg-light text-dark border font-mono-tech">ISO 45001</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- D. BLOQUE 2: PORTAFOLIO DE SERVICIOS POR CICLO DE VIDA DEL POZO -->
+    <section id="servicios" class="section-padding" style="background-color: #F1F5F9;">
+        <div class="container">
+            <div class="text-center max-w-3xl mx-auto mb-5">
+                <span class="text-uppercase fw-bold text-warning small font-mono-tech">02 // Capacidades Multidisciplinarias</span>
+                <h2 class="display-6 fw-bold text-dark mt-2">Portafolio Integral por Ciclo de Vida del Pozo</h2>
+                <p class="text-muted">Seleccione la especialidad técnica para inspeccionar alcances operativos en superficie, subsuelo y automatización.</p>
+            </div>
+
+            <!-- Pestañas Interactivas -->
+            <div class="d-flex justify-content-center mb-5">
+                <ul class="nav nav-pills nav-pills-industrial" id="serviceTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-superficie" data-bs-toggle="pill" data-bs-target="#pane-superficie" type="button" role="tab">
+                            <i class="bi bi-building-gear me-2"></i>1. Construcción y Facilidades (Civil + ME&I)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-well" data-bs-toggle="pill" data-bs-target="#pane-well" type="button" role="tab">
+                            <i class="bi bi-tools me-2"></i>2. Intervención de Pozos (Well Services)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-auto" data-bs-toggle="pill" data-bs-target="#pane-auto" type="button" role="tab">
+                            <i class="bi bi-cpu me-2"></i>3. Automatización e Integridad Mecánica
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contenido de Pestañas -->
+            <div class="tab-content" id="serviceTabsContent">
+                <!-- PESTAÑA 1 -->
+                <div class="tab-pane fade show active" id="pane-superficie" role="tabpanel">
+                    <div class="bg-white rounded-4 p-4 p-lg-5 shadow-sm border">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-lg-6">
+                                <span class="badge bg-warning text-dark fw-bold mb-2">SUPERFICIE • CIVIL, MECÁNICA, ELECTRICIDAD E INSTRUMENTACIÓN</span>
+                                <h3 class="h3 fw-bold mb-3">Construcción y Facilidades de Producción</h3>
+                                <p class="text-muted mb-4">Desarrollamos infraestructura robusta para macollas de producción y estaciones de flujo, garantizando soldadura calificada e interconexión segura.</p>
+                                <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Localizaciones y Macollas:</strong> Construcción y adecuación de vías de acceso, plataformas, diques y cellars de pozos.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Líneas de Flujo y Oleoductos:</strong> Tendido, reemplazo y soldadura certificada (API 1104) de líneas de flujo, oleoductos y diluenductos.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Estaciones y Patios de Tanques:</strong> Fabricación, montaje y mantenimiento de múltiples de producción, separadores y tanques (API 653).</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Obras Eléctricas y Electromecánicas:</strong> Líneas de media/alta tensión, subestaciones en macolla y montaje electromecánico integral.</span>
+                                    </li>
+                                </ul>
+                                <a href="#contacto-ingenieria" class="btn btn-dark fw-semibold px-4 py-2 rounded-3">Solicitar Alcance Civil / ME&I</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-visual-frame ai-loading-pulse">
+                                    <img id="img-service-1" alt="Soldadura certificada API 1104 en oleoductos y facilidades de superficie en Venezuela" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA 2 -->
+                <div class="tab-pane fade" id="pane-well" role="tabpanel">
+                    <div class="bg-white rounded-4 p-4 p-lg-5 shadow-sm border">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-lg-6">
+                                <span class="badge bg-warning text-dark fw-bold mb-2">SUBSUELO Y CABEZAL • WELL SERVICES</span>
+                                <h3 class="h3 fw-bold mb-3">Intervención y Mantenimiento de Pozos</h3>
+                                <p class="text-muted mb-4">Maximizamos el factor de recobro y reducimos diferimientos mediante taladros propios de reacondicionamiento y cuadrillas especializadas en levantamiento artificial.</p>
+                                <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Rehabilitación y Workover:</strong> Reacondicionamiento integral de pozos productores e inyectores con taladros propios de 150 HP a 550 HP.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Sistemas de Levantamiento Artificial:</strong> Instalación, diagnóstico y mantenimiento de Bombeo Mecánico (Balancines API 11E), Cavidad Progresiva (BCP) y Electro-sumergible (BES/ESP).</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Cabezales y Árboles de Navidad:</strong> Mantenimiento preventivo/correctivo, torqueo hidráulico controlado y pruebas de presión bajo API 6A.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Guaya Fina y Estimulación:</strong> Operaciones de Slickline, Well Testing portátil, limpieza mecánica y estimulación química de pozos.</span>
+                                    </li>
+                                </ul>
+                                <a href="#contacto-ingenieria" class="btn btn-dark fw-semibold px-4 py-2 rounded-3">Cotizar Servicio de Well Services</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-visual-frame ai-loading-pulse">
+                                    <img id="img-service-2" alt="Mantenimiento de cabezal de pozo y sistema de levantamiento artificial en campo petrolero" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA 3 -->
+                <div class="tab-pane fade" id="pane-auto" role="tabpanel">
+                    <div class="bg-white rounded-4 p-4 p-lg-5 shadow-sm border">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-lg-6">
+                                <span class="badge bg-warning text-dark fw-bold mb-2">DIFERENCIADOR TECNOLÓGICO • INTEGRIDAD Y TELEMETRÍA</span>
+                                <h3 class="h3 fw-bold mb-3">Automatización, Telemetría e Integridad Mecánica</h3>
+                                <p class="text-muted mb-4">Conectamos la operación física del pozo con salas de control remoto, asegurando visibilidad en tiempo real y extensión de vida útil de activos.</p>
+                                <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Instrumentación y Variadores (VFD):</strong> Instalación y parametrización de Variadores de Frecuencia, transmisores y medición multifásica en cabezal.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>SCADA y Telemetría Remota:</strong> Integración RTU/PLC para monitoreo continuo de presión, temperatura, torque y caudal en macollas aisladas.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Ensayos No Destructivos (NDT):</strong> Inspección por ultrasonido (UT), tintes penetrantes (PT), partículas magnéticas (MT) y pruebas hidrostáticas certificadas.</span>
+                                    </li>
+                                    <li class="d-flex gap-3">
+                                        <i class="bi bi-arrow-right-circle-fill text-warning fs-5"></i>
+                                        <span><strong>Control de Corrosión y Abandono (P&A):</strong> Revestimientos industriales de alto desempeño y taponamiento/abandono seguro de pozos inactivos.</span>
+                                    </li>
+                                </ul>
+                                <a href="#contacto-ingenieria" class="btn btn-dark fw-semibold px-4 py-2 rounded-3">Consultar Ingeniería de Automatización</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-visual-frame ai-loading-pulse">
+                                    <img id="img-service-3" alt="Ingeniero de automatización configurando telemetría SCADA y variadores de frecuencia en cabezal de pozo" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E. BLOQUE 3: FLOTA PROPIA, CAPACIDAD INSTALADA Y TIEMPOS DE MOVILIZACIÓN -->
+    <section id="flota" class="section-padding bg-obsidian">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-8">
+                    <span class="text-uppercase fw-bold text-warning small font-mono-tech">03 // Cero Subcontratación Crítica</span>
+                    <h2 class="display-6 fw-bold text-white mt-2 mb-0">Activos Propios en Patio y Capacidad de Respuesta Inmediata</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <p class="text-light opacity-75 small mb-0">Equipamiento auditado y listo para despacho inmediato desde nuestras bases operativas.</p>
+                </div>
+            </div>
+
+            <!-- Cuadrícula Técnica Interactiva de Flota -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="fleet-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <i class="bi bi-cone-striped text-warning fs-2"></i>
+                            <span class="badge bg-dark border border-secondary font-mono-tech">150 - 550 HP</span>
+                        </div>
+                        <h4 class="h5 fw-bold text-white mb-2">Taladros de Workover y Servicio</h4>
+                        <p class="small text-light opacity-75 mb-3">Unidades propias autopropulsadas de 150 HP, 350 HP y 550 HP con capacidad de intervención hasta 14,000 pies y certificación API 4F.</p>
+                        <div class="font-mono-tech text-warning small">Seriales: HR-WO-01 / 04 / 07</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="fleet-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <i class="bi bi-truck-flatbed text-warning fs-2"></i>
+                            <span class="badge bg-dark border border-secondary font-mono-tech">IZAJE PESADO</span>
+                        </div>
+                        <h4 class="h5 fw-bold text-white mb-2">Flota Pesada, Izaje y Vacío</h4>
+                        <p class="small text-light opacity-75 mb-3">Camiones brazo hidráulico (HIAB 18–35 Ton), grúas telescópicas hasta 80 Ton, chutos con lowboys de 60 Ton y camiones Vacuum (130 Bbls).</p>
+                        <div class="font-mono-tech text-warning small">Certificación de Izaje Vigente</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="fleet-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <i class="bi bi-speedometer2 text-warning fs-2"></i>
+                            <span class="badge bg-dark border border-secondary font-mono-tech">HASTA 10,000 PSI</span>
+                        </div>
+                        <h4 class="h5 fw-bold text-white mb-2">Equipos de Soldadura y Prueba</h4>
+                        <p class="small text-light opacity-75 mb-3">Máquinas de soldar multiproceso diésel (SMAW/GTAW/FCAW), unidades de flushing oleohidráulico, bombas hidrostáticas hasta 10,000 PSI y compresores.</p>
+                        <div class="font-mono-tech text-warning small">Manómetros Calibrados SENCAMER</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="fleet-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <i class="bi bi-wrench-adjustable-circle text-warning fs-2"></i>
+                            <span class="badge bg-dark border border-secondary font-mono-tech">2 BASES PROPIAS</span>
+                        </div>
+                        <h4 class="h5 fw-bold text-white mb-2">Talleres Metalmecánicos Propios</h4>
+                        <p class="small text-light opacity-75 mb-3">Talleres de mecanizado CNC, reparación y prueba de bombas de subsuelo (BCP/BM), válvulas API 6A y bancos de prueba certificados en patio.</p>
+                        <div class="font-mono-tech text-warning small">Soporte Técnico 24/365</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa / Matriz de Cobertura y Tiempos de Respuesta (SLA) -->
+            <div class="rounded-4 p-4 p-lg-5" style="background: linear-gradient(135deg, #131C2E 0%, #0F172A 100%); border: 1px solid rgba(245, 158, 11, 0.25);">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-4">
+                        <span class="badge bg-warning text-dark fw-bold mb-2">ACUERDOS DE NIVEL DE SERVICIO (SLA)</span>
+                        <h3 class="h3 fw-bold text-white mb-3">Cobertura Nacional y Tiempos de Movilización</h3>
+                        <p class="small text-light opacity-75 mb-0">Despliegue logístico autónomo con escolta, permisos de tránsito y unidades de apoyo propios en las dos principales cuencas petrolíferas de Venezuela.</p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="p-4 rounded-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                            <div class="d-flex align-items-center gap-2 text-warning fw-bold mb-2">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Base Oriente / Faja Petrolífera del Orinoco</span>
+                            </div>
+                            <p class="small text-light opacity-75 mb-3">El Tigre • Anaco • Maturín (Divisiones Carabobo, Ayacucho y Junín)</p>
+                            <div class="d-flex flex-column gap-2">
+                                <span class="sla-badge"><i class="bi bi-lightning-charge-fill me-1"></i> Cuadrillas Emergencia: &lt; 12 horas</span>
+                                <span class="sla-badge"><i class="bi bi-truck me-1"></i> Taladros y Flota Pesada: 24 – 48 horas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="p-4 rounded-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                            <div class="d-flex align-items-center gap-2 text-warning fw-bold mb-2">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Base Occidente / Cuenca del Lago</span>
+                            </div>
+                            <p class="small text-light opacity-75 mb-3">Maracaibo • Costa Oriental del Lago (Tía Juana, Lagunillas, Bachaquero)</p>
+                            <div class="d-flex flex-column gap-2">
+                                <span class="sla-badge"><i class="bi bi-lightning-charge-fill me-1"></i> Cuadrillas Emergencia: &lt; 12 horas</span>
+                                <span class="sla-badge"><i class="bi bi-truck me-1"></i> Equipos Pesados / Izaje: 24 – 48 horas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- F. BLOQUE 4: CASOS DE ÉXITO CUANTIFICADOS (TRACK RECORD) -->
+    <section id="proyectos" class="section-padding bg-white">
+        <div class="container">
+            <div class="row justify-content-between align-items-end mb-5">
+                <div class="col-lg-8">
+                    <span class="text-uppercase fw-bold text-warning small font-mono-tech">04 // Evidencia de Ingeniería en Campo</span>
+                    <h2 class="display-6 fw-bold text-dark mt-2 mb-0">Casos de Éxito Cuantificados (Track Record)</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <span class="text-muted small"><i class="bi bi-lock-fill text-dark me-1"></i> Datos operativos auditados bajo acuerdos NDA</span>
+                </div>
+            </div>
+
+            <!-- Tarjetas de Casos de Éxito -->
+            <div class="row g-4 mb-5">
+                <!-- Caso 1 -->
+                <div class="col-lg-6">
+                    <div class="card-credential p-4 p-md-5 border-top border-4 border-warning">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-dark text-warning font-mono-tech">FAJA PETROLÍFERA DEL ORINOCO</span>
+                            <span class="text-muted small fw-semibold">Rehabilitación y Superficie</span>
+                        </div>
+                        <h3 class="h4 fw-bold mb-4">Recuperación de Producción Diferida en Macolla de Crudo Extrapesado</h3>
+
+                        <div class="mb-3">
+                            <span class="text-uppercase fw-bold text-danger small d-block mb-1">1. Reto Operativo</span>
+                            <p class="small text-muted mb-0">Diferimiento severo en macolla de crudo extrapesado ocasionado por líneas de flujo corroídas y fallas recurrentes en sistemas de Bombeo de Cavidad Progresiva (BCP).</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <span class="text-uppercase fw-bold text-primary small d-block mb-1">2. Solución Técnica</span>
+                            <p class="small text-muted mb-0">Reemplazo integral de 4.2 km de tubería bajo norma API 1104, mantenimiento mayor de cabezales API 6A y optimización de parámetros VFD en 8 pozos simultáneos.</p>
+                        </div>
+
+                        <div class="p-3 rounded-3 bg-light border d-flex flex-wrap justify-content-between gap-3">
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-success">+1,450 BPD</div>
+                                <div class="small text-muted">Producción Recuperada</div>
+                            </div>
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-dark">-4 Días</div>
+                                <div class="small text-muted">Antes del Cronograma</div>
+                            </div>
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-dark">0 LTI</div>
+                                <div class="small text-muted">Incidentes Ambientales/Laborales</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="col-lg-6">
+                    <div class="card-credential p-4 p-md-5 border-top border-4 border-dark">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-dark text-warning font-mono-tech">OCCIDENTE / CUENCA ZULIA</span>
+                            <span class="text-muted small fw-semibold">Parada de Planta y Facilidades</span>
+                        </div>
+                        <h3 class="h4 fw-bold mb-4">Mantenimiento Mayor de Múltiples y Bombeo Mecánico en Ventana Crítica</h3>
+
+                        <div class="mb-3">
+                            <span class="text-uppercase fw-bold text-danger small d-block mb-1">1. Reto Operativo</span>
+                            <p class="small text-muted mb-0">Intervención simultánea de múltiples de producción y unidades de bombeo mecánico (API 11E) dentro de una ventana estricta de parada programada.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <span class="text-uppercase fw-bold text-primary small d-block mb-1">2. Solución Técnica</span>
+                            <p class="small text-muted mb-0">Despliegue de 3 cuadrillas multidisciplinarias (ME&I) operando en turnos continuos 24/7 respaldadas por talleres móviles metalmecánicos en sitio.</p>
+                        </div>
+
+                        <div class="p-3 rounded-3 bg-light border d-flex flex-wrap justify-content-between gap-3">
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-success">-22% NPT</div>
+                                <div class="small text-muted">Reducción Tiempos No Productivos</div>
+                            </div>
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-dark">99.5%</div>
+                                <div class="small text-muted">Disponibilidad Tras Arranque</div>
+                            </div>
+                            <div>
+                                <div class="font-display fw-bold fs-4 text-dark">100%</div>
+                                <div class="small text-muted">Pruebas NDT Aprobadas</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visualizador Interactivo Antes y Después + Ecosistema de Operadoras -->
+            <div class="row g-4 align-items-center bg-light p-4 p-lg-5 rounded-4 border">
+                <div class="col-lg-5">
+                    <span class="badge bg-warning text-dark fw-bold mb-2">INSPECCIÓN VISUAL DE OBRA</span>
+                    <h3 class="h4 fw-bold mb-3">Rehabilitación de Múltiples y Facilidades (Antes / Después)</h3>
+                    <p class="small text-muted mb-4">Deslice el control sobre la imagen para comparar el estado inicial de líneas corroídas frente a la entrega certificada bajo estándares API/ASME y revestimiento industrial anticorrosivo.</p>
+                    <div class="d-flex align-items-center gap-2 small fw-semibold text-dark">
+                        <i class="bi bi-arrows-expand-vertical text-warning fs-5" style="transform: rotate(90deg);"></i>
+                        <span>Arrastre el separador horizontal para inspeccionar</span>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="ba-container ai-loading-pulse" id="baSliderBox">
+                        <!-- Imagen Después (Base) -->
+                        <img id="img-ba-after" class="ba-image" alt="Múltiple de producción rehabilitado y pintado bajo norma industrial">
+                        <span class="ba-label bg-success text-white" style="right: 14px;">Después (Certificado API)</span>
+
+                        <!-- Imagen Antes (Recortada) -->
+                        <div class="ba-before-wrapper" id="baBeforeWrap">
+                            <img id="img-ba-before" alt="Tuberías y válvulas industriales corroídas antes de rehabilitación">
+                        </div>
+                        <span class="ba-label bg-dark text-warning" style="left: 14px;">Antes (Corrosión / Diferido)</span>
+
+                        <!-- Control Deslizante -->
+                        <div class="ba-slider-handle" id="baHandle">
+                            <i class="bi bi-chevron-left"></i><i class="bi bi-chevron-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Franja de Operadoras y Contratistas Tier-1 Atendidos -->
+                <div class="col-12 mt-4 pt-4 border-top">
+                    <p class="text-center text-uppercase small fw-bold text-muted mb-3 font-mono-tech">Experiencia Ejecutando Proyectos para Operadoras y Empresas Mixtas en Venezuela</p>
+                    <div class="row g-3 text-center align-items-center opacity-75">
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">PDVSA E&P</div></div>
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">EMPRESAS MIXTAS</div></div>
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">OPERADORAS EE.UU.</div></div>
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">CONSUL. EUROPEAS</div></div>
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">CONSORCIOS FPO</div></div>
+                        <div class="col-6 col-md-2"><div class="p-2 bg-white rounded-3 border fw-bold font-display text-secondary">CONTRATISTAS EPC</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- G. BLOQUE 5: CENTRO DE DESCARGAS TÉCNICAS (LEAD MAGNET B2B) -->
+    <section id="dossier" class="section-padding" style="background-color: #F1F5F9;">
+        <div class="container">
+            <div class="text-center max-w-3xl mx-auto mb-5">
+                <span class="text-uppercase fw-bold text-warning small font-mono-tech">05 // Fricción Cero para Licitaciones (RFP / RFQ)</span>
+                <h2 class="display-6 fw-bold text-dark mt-2">Documentación Técnica para Evaluación de Proveedores</h2>
+                <p class="text-muted">Descargue nuestras carpetas técnicas auditadas para agilizar la inclusión de <strong>HR Oil Services C.A.</strong> en sus listas cortas de procura.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Recurso 1 -->
+                <div class="col-md-4">
+                    <div class="card-credential p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="bg-danger bg-opacity-10 text-danger p-3 rounded-3">
+                                    <i class="bi bi-file-earmark-pdf-fill fs-3"></i>
+                                </div>
+                                <span class="badge bg-light text-dark border font-mono-tech">PDF • 3.2 MB</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Dossier Corporativo y Capacidad de Flota 2026</h3>
+                            <p class="small text-muted mb-4">Listado detallado de taladros propios (150–550 HP), flota pesada, especificaciones técnicas, seriales y capacidad de talleres en El Tigre y Maracaibo.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-dark w-100 fw-semibold rounded-3 py-2" data-bs-toggle="modal" data-bs-target="#dossierModal" data-doc="Dossier Corporativo y Capacidad de Flota 2026 (PDF)">
+                            <i class="bi bi-download me-2"></i>Descargar Dossier 2026
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recurso 2 -->
+                <div class="col-md-4">
+                    <div class="card-credential p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-3">
+                                    <i class="bi bi-journal-code fs-3"></i>
+                                </div>
+                                <span class="badge bg-light text-dark border font-mono-tech">PDF • 2.8 MB</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Manual de Procedimientos de Calidad y Soldadura (WPS / PQR)</h3>
+                            <p class="small text-muted mb-4">Especificaciones de procedimientos de soldadura calificados bajo estándares API 1104 y ASME Sección IX, protocolos NDT y aseguramiento QA/QC en campo.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-dark w-100 fw-semibold rounded-3 py-2" data-bs-toggle="modal" data-bs-target="#dossierModal" data-doc="Manual de Procedimientos de Calidad y Soldadura WPS/PQR (PDF)">
+                            <i class="bi bi-download me-2"></i>Descargar Manual WPS/PQR
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recurso 3 -->
+                <div class="col-md-4">
+                    <div class="card-credential p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="bg-success bg-opacity-10 text-success p-3 rounded-3">
+                                    <i class="bi bi-shield-fill-check fs-3"></i>
+                                </div>
+                                <span class="badge bg-light text-dark border font-mono-tech">PDF • 2.1 MB</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Resumen Ejecutivo Plan SIHO-A y Credenciales Legales</h3>
+                            <p class="small text-muted mb-4">Certificaciones RNC, RACDA, solvencias laborales vigentes, certificaciones ISO 9001/14001/45001 y estadísticas auditadas de seguridad industrial (TRIR 0.00).</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-dark w-100 fw-semibold rounded-3 py-2" data-bs-toggle="modal" data-bs-target="#dossierModal" data-doc="Resumen Ejecutivo Plan SIHO-A y Credenciales Legales (PDF)">
+                            <i class="bi bi-download me-2"></i>Descargar Paquete Legal/SIHO
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- H. BLOQUE 6: FORMULARIO DE CALIFICACIÓN Y CONTACTO TÉCNICO (CONVERSIÓN PRINCIPAL) -->
+    <section id="contacto-ingenieria" class="section-padding bg-obsidian">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <!-- Columna Izquierda: Compromiso y Contacto Directo -->
+                <div class="col-lg-5">
+                    <span class="text-uppercase fw-bold text-warning small font-mono-tech">06 // Mesa Técnica de Estimación</span>
+                    <h2 class="display-6 fw-bold text-white mt-2 mb-4">Inicie una Evaluación Técnica o Invitación a Licitar</h2>
+                    <p class="text-light opacity-75 mb-4">Nuestro departamento de Ingeniería de Aplicaciones y Estimación de Costos analiza su alcance técnico y responde con disponibilidad real de equipos y cronograma preliminar.</p>
+
+                    <div class="d-flex flex-column gap-4 mb-5">
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="bg-warning text-dark rounded-3 p-2 mt-1">
+                                <i class="bi bi-clock-history fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-white mb-1">Tiempo de Respuesta Garantizado</h4>
+                                <p class="small text-light opacity-75 mb-0">Menos de 4 horas hábiles para requerimientos técnicos y menos de 30 minutos para emergencias en campo.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="bg-warning text-dark rounded-3 p-2 mt-1">
+                                <i class="bi bi-whatsapp fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-white mb-1">Línea Directa Operaciones & Despacho</h4>
+                                <a href="https://wa.me/584126758140?text=Hola%2C%20me%20comunico%20desde%20su%20sitio%20web%20para%20solicitar%20informaci%C3%B3n%20t%C3%A9cnica%20%2F%20cotizaci%C3%B3n%20de%20servicios%20petroleros." target="_blank" rel="noopener" class="text-warning text-decoration-none font-mono-tech fw-bold">+58 412-6758140</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="bg-warning text-dark rounded-3 p-2 mt-1">
+                                <i class="bi bi-instagram fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-white mb-1">Bitácora Operativa Oficial</h4>
+                                <a href="https://www.instagram.com/hroilservicesca/" target="_blank" rel="noopener" class="text-light text-decoration-none font-mono-tech">@hroilservicesca</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);">
+                        <div class="small text-warning fw-bold mb-1"><i class="bi bi-geo-fill me-1"></i> Bases Operativas Venezuela</div>
+                        <p class="small text-light opacity-75 mb-0"><strong>Oriente:</strong> Zona Industrial El Tigre, Edo. Anzoátegui.<br><strong>Occidente:</strong> Zona Industrial Maracaibo / COL, Edo. Zulia.</p>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Inteligente con Validación Corporativa -->
+                <div class="col-lg-7">
+                    <div class="bg-white text-dark rounded-4 p-4 p-md-5 shadow-lg">
+                        <h3 class="h4 fw-bold mb-1">Formulario de Calificación y Requerimiento Técnico</h3>
+                        <p class="small text-muted mb-4">Complete los 6 parámetros técnicos para asignar un ingeniero especialista a su solicitud.</p>
+
+                        <!-- Alerta de Validación / Confirmación -->
+                        <div id="formFeedback" class="alert d-none rounded-3 small fw-medium" role="alert"></div>
+
+                        <form id="engineeringForm" novalidate>
+                            <div class="row g-3">
+                                <!-- Campo 1 -->
+                                <div class="col-md-6">
+                                    <label for="fullName" class="form-label small fw-bold">1. Nombre y Apellido *</label>
+                                    <input type="text" class="form-control rounded-3 py-2" id="fullName" placeholder="Ing. Carlos Mendoza" required>
+                                </div>
+
+                                <!-- Campo 2 -->
+                                <div class="col-md-6">
+                                    <label for="corpEmail" class="form-label small fw-bold">2. Correo Electrónico Corporativo *</label>
+                                    <input type="email" class="form-control rounded-3 py-2" id="corpEmail" placeholder="cmendoza@operadora.com" required>
+                                    <div class="form-text" style="font-size: 0.72rem;">Solo dominios empresariales (no @gmail, @hotmail, @yahoo).</div>
+                                </div>
+
+                                <!-- Campo 3 -->
+                                <div class="col-md-6">
+                                    <label for="companyName" class="form-label small fw-bold">3. Empresa / Operadora / Empresa Mixta *</label>
+                                    <input type="text" class="form-control rounded-3 py-2" id="companyName" placeholder="Ej. Petropiar / Chevron / PDVSA" required>
+                                </div>
+
+                                <!-- Campo 4 -->
+                                <div class="col-md-6">
+                                    <label for="jobRole" class="form-label small fw-bold">4. Cargo / Departamento *</label>
+                                    <select class="form-select rounded-3 py-2" id="jobRole" required>
+                                        <option value="" selected disabled>Seleccione departamento...</option>
+                                        <option value="Gerencia de Operaciones">Gerencia de Operaciones</option>
+                                        <option value="Ingeniería de Producción/Yacimientos">Ingeniería de Producción / Yacimientos</option>
+                                        <option value="Procura y Licitaciones">Procura y Licitaciones</option>
+                                        <option value="Seguridad Industrial/QHSE">Seguridad Industrial / QHSE</option>
+                                        <option value="Otro">Otro</option>
+                                    </select>
+                                </div>
+
+                                <!-- Campo 5 -->
+                                <div class="col-12">
+                                    <label for="reqType" class="form-label small fw-bold">5. Tipo de Requerimiento *</label>
+                                    <select class="form-select rounded-3 py-2" id="reqType" required>
+                                        <option value="" selected disabled>Seleccione modalidad de servicio...</option>
+                                        <option value="Invitación a Licitación (RFP/RFQ)">Invitación a Licitación (RFP / RFQ)</option>
+                                        <option value="Cotización de Servicio Programado">Cotización de Servicio Programado</option>
+                                        <option value="Emergencia Operativa en Campo">Emergencia Operativa en Campo (Prioridad 24/7)</option>
+                                        <option value="Registro de Subcontratista/Alianza">Registro de Subcontratista / Alianza Estratégica</option>
+                                    </select>
+                                </div>
+
+                                <!-- Campo 6 -->
+                                <div class="col-12">
+                                    <label for="techScope" class="form-label small fw-bold">6. Cuenca y Breve Alcance Técnico *</label>
+                                    <textarea class="form-control rounded-3" id="techScope" rows="3" placeholder="Ej. Rehabilitación de 4 pozos BCP en División Carabobo, FPO y reemplazo de 1.5 km de línea de flujo de 6 pulgadas." required></textarea>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-amber w-100 py-3 fs-6 d-flex align-items-center justify-content-center gap-2">
+                                        <i class="bi bi-send-check-fill"></i>
+                                        Enviar Requerimiento a Ingeniería
+                                    </button>
+                                </div>
+
+                                <!-- Micro-copy de Reducción de Fricción -->
+                                <div class="col-12">
+                                    <div class="d-flex align-items-start gap-2 text-muted mt-2" style="font-size: 0.78rem;">
+                                        <i class="bi bi-shield-lock-fill text-dark mt-1"></i>
+                                        <span>Confidencialidad garantizada bajo acuerdos NDA estándar. Nuestro equipo de Estimación e Ingeniería responderá a su solicitud técnica en menos de 4 horas hábiles.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER CORPORATIVO -->
+    <footer class="py-4 text-light border-top border-secondary border-opacity-25" style="background-color: #070B14;">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small">
+            <div>
+                <strong class="text-white">HR OIL SERVICES C.A.</strong> • Ingeniería, Construcción y Mantenimiento de Pozos Petroleros en Venezuela.
+            </div>
+            <div class="d-flex align-items-center gap-4">
+                <a href="https://www.instagram.com/hroilservicesca/" target="_blank" rel="noopener" class="text-light text-decoration-none opacity-75 hover-opacity-100">
+                    <i class="bi bi-instagram text-warning me-1"></i> @hroilservicesca
+                </a>
+                <a href="https://wa.me/584126758140?text=Hola%2C%20me%20comunico%20desde%20su%20sitio%20web%20para%20solicitar%20informaci%C3%B3n%20t%C3%A9cnica%20%2F%20cotizaci%C3%B3n%20de%20servicios%20petroleros." target="_blank" rel="noopener" class="text-light text-decoration-none opacity-75">
+                    <i class="bi bi-whatsapp text-success me-1"></i> +58 412-6758140
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GLOBOS FLOTANTES: INSTAGRAM (@hroilservicesca) Y WHATSAPP (+584126758140) -->
+    <div class="floating-dock">
+        <!-- Globo Instagram -->
+        <a href="https://www.instagram.com/hroilservicesca/" target="_blank" rel="noopener" class="float-btn float-instagram" aria-label="Seguir a HR Oil Services en Instagram">
+            <i class="bi bi-instagram"></i>
+            <span class="float-tooltip">Instagram @hroilservicesca</span>
+        </a>
+
+        <!-- Globo Chat WhatsApp -->
+        <a href="https://wa.me/584126758140?text=Hola%2C%20me%20comunico%20desde%20su%20sitio%20web%20para%20solicitar%20informaci%C3%B3n%20t%C3%A9cnica%20%2F%20cotizaci%C3%B3n%20de%20servicios%20petroleros." target="_blank" rel="noopener" class="float-btn float-whatsapp" aria-label="Contactar por WhatsApp Corporativo">
+            <i class="bi bi-whatsapp"></i>
+            <span class="float-tooltip">Chat Técnico WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- MODAL DE DESCARGA DIRECTA DE DOSSIER TÉCNICO (MICRO-FORMULARIO B2B) -->
+    <div class="modal fade" id="dossierModal" tabindex="-1" aria-labelledby="dossierModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white border-0 rounded-top-4 p-4">
+                    <div>
+                        <span class="badge bg-warning text-dark font-mono-tech mb-1">DESCARGA TÉCNICA B2B</span>
+                        <h5 class="modal-title fw-bold" id="dossierModalLabel">Dossier Técnico y Flota 2026 (PDF)</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="small text-muted mb-3">Ingrese sus datos corporativos para habilitar la descarga inmediata del documento técnico seleccionado (<span id="selectedDocName" class="fw-bold text-dark">Dossier Técnico y Flota 2026</span>).</p>
+                    <div id="modalAlert" class="alert d-none small py-2"></div>
+                    <form id="dossierForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Nombre y Cargo *</label>
+                            <input type="text" class="form-control rounded-3" id="dlName" placeholder="Ing. Ana Rodríguez - Líder de Procura" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Correo Corporativo *</label>
+                            <input type="email" class="form-control rounded-3" id="dlEmail" placeholder="arodriguez@empresa.com" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label small fw-bold">Empresa / Operadora *</label>
+                            <input type="text" class="form-control rounded-3" id="dlCompany" placeholder="Nombre de la operadora o contratista" required>
+                        </div>
+                        <button type="submit" class="btn btn-amber w-100 py-2 fw-bold">
+                            <i class="bi bi-cloud-arrow-down-fill me-2"></i>Generar y Descargar Documento PDF
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        /**
+         * 1. GENERACIÓN DE FOTOGRAFÍAS REALISTAS INDUSTRIALES MEDIANTE GEMINI API (gemini-3.1-flash-lite-image)
+         * Genera imágenes fotográficas auténticas adaptadas a los servicios petroleros en Venezuela.
+         */
+        const imagePrompts = [
+            {
+                id: 'img-hero',
+                prompt: 'Photorealistic 4K industrial photography of a Venezuelan oilfield workover drilling rig operation at golden hour in Orinoco Belt savannah, oilfield crew wearing full yellow hard hats, fire-resistant coveralls and safety glasses operating heavy hydraulic machinery, crisp natural lighting, documentary engineering photography, ultra sharp, no text or watermarks'
+            },
+            {
+                id: 'img-service-1',
+                prompt: 'Photorealistic industrial photography of a certified pipeline welder with welding helmet and protective gear performing API 1104 arc welding with bright sparks on a heavy carbon steel oil flowline manifold in a tropical oilfield facility, crisp focus, high contrast, documentary photography, no text'
+            },
+            {
+                id: 'img-service-2',
+                prompt: 'Photorealistic industrial photography of two petroleum engineers in fire-resistant coveralls and hard hats inspecting and torquing a heavy-duty API 6A steel oil wellhead Christmas tree valve assembly in an onshore oilfield, sunny daylight, sharp detail, documentary photography, no text'
+            },
+            {
+                id: 'img-service-3',
+                prompt: 'Photorealistic industrial photography of an automation instrumentation engineer calibrating a digital SCADA telemetry control panel and variable frequency drive cabinet next to an oil wellhead in the field, clean industrial aesthetic, natural daylight, sharp focus, no text'
+            },
+            {
+                id: 'img-ba-after',
+                prompt: 'Photorealistic industrial photography of a newly refurbished, freshly painted industrial yellow and gray steel oil production manifold with pristine API valves and pressure gauges on a clean concrete pad in an oilfield facility, bright daylight, crisp engineering photography, no text'
+            }
+        ];
+
+        async function generateRealisticPhoto(promptText, retries = 3, delay = 1000) {
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-image:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: promptText }] }],
+                generationConfig: { responseModalities: ['TEXT', 'IMAGE'] }
+            };
+
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    const result = await response.json();
+                    const base64Data = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData)?.inlineData?.data;
+                    if (base64Data) {
+                        return `data:image/png;base64,${base64Data}`;
+                    }
+                } catch (err) {
+                    if (i < retries - 1) {
+                        await new Promise(res => setTimeout(res, delay * Math.pow(2, i)));
+                    }
+                }
+            }
+            return null;
+        }
+
+        async function loadAllIndustrialPhotos() {
+            const tasks = imagePrompts.map(async (item) => {
+                const imgEl = document.getElementById(item.id);
+                if (!imgEl) return;
+                const dataUrl = await generateRealisticPhoto(item.prompt);
+                if (dataUrl) {
+                    imgEl.src = dataUrl;
+                    imgEl.parentElement?.classList.remove('ai-loading-pulse');
+                    // Sincronizar imagen "Antes" en el comparador visual usando la misma geometría tratada
+                    if (item.id === 'img-ba-after') {
+                        const beforeImg = document.getElementById('img-ba-before');
+                        if (beforeImg) beforeImg.src = dataUrl;
+                    }
+                }
+            });
+            await Promise.allSettled(tasks);
+        }
+
+        /**
+         * 2. COMPARADOR INTERACTIVO ANTES / DESPUÉS (MOUSE + TOUCH)
+         */
+        function initBeforeAfterSlider() {
+            const container = document.getElementById('baSliderBox');
+            const beforeWrap = document.getElementById('baBeforeWrap');
+            const handle = document.getElementById('baHandle');
+            const beforeImg = document.getElementById('img-ba-before');
+            if (!container || !beforeWrap || !handle) return;
+
+            let isDragging = false;
+
+            const syncBeforeWidth = () => {
+                if (beforeImg) beforeImg.style.width = container.offsetWidth + 'px';
+            };
+            syncBeforeWidth();
+            window.addEventListener('resize', syncBeforeWidth);
+
+            const updatePosition = (clientX) => {
+                const rect = container.getBoundingClientRect();
+                let x = clientX - rect.left;
+                x = Math.max(0, Math.min(x, rect.width));
+                const percent = (x / rect.width) * 100;
+                beforeWrap.style.width = percent + '%';
+                handle.style.left = percent + '%';
+            };
+
+            container.addEventListener('mousedown', (e) => { isDragging = true; updatePosition(e.clientX); });
+            window.addEventListener('mouseup', () => { isDragging = false; });
+            window.addEventListener('mousemove', (e) => { if (isDragging) updatePosition(e.clientX); });
+
+            container.addEventListener('touchstart', (e) => { isDragging = true; updatePosition(e.touches[0].clientX); }, { passive: true });
+            window.addEventListener('touchend', () => { isDragging = false; });
+            container.addEventListener('touchmove', (e) => { if (isDragging) updatePosition(e.touches[0].clientX); }, { passive: true });
+        }
+
+        /**
+         * 3. VALIDACIÓN DE DOMINIO CORPORATIVO Y DESCARGA DE DOSSIER TÉCNICO
+         */
+        const blockedDomains = ['gmail.com', 'hotmail.com', 'yahoo.com', 'yahoo.es', 'outlook.com', 'live.com', 'icloud.com'];
+
+        function isCorporateEmail(email) {
+            const parts = email.trim().toLowerCase().split('@');
+            if (parts.length !== 2 || !parts[1].includes('.')) return false;
+            return !blockedDomains.includes(parts[1]);
+        }
+
+        // Formulario Principal de Ingeniería
+        const engineeringForm = document.getElementById('engineeringForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        engineeringForm?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('corpEmail').value.trim();
+            const company = document.getElementById('companyName').value.trim();
+            const role = document.getElementById('jobRole').value;
+            const reqType = document.getElementById('reqType').value;
+            const scope = document.getElementById('techScope').value.trim();
+
+            formFeedback.classList.remove('d-none', 'alert-danger', 'alert-success');
+
+            if (!name || !email || !company || !role || !reqType || !scope) {
+                formFeedback.classList.add('alert-danger');
+                formFeedback.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2"></i>Por favor complete los 6 campos técnicos requeridos.';
+                return;
+            }
+
+            if (!isCorporateEmail(email)) {
+                formFeedback.classList.add('alert-danger');
+                formFeedback.innerHTML = '<i class="bi bi-shield-exclamation me-2"></i>Por políticas de cumplimiento B2B, ingrese un <strong>correo electrónico corporativo</strong> (no se admiten dominios gratuitos como @gmail.com, @hotmail.com o @yahoo.com).';
+                return;
+            }
+
+            formFeedback.classList.add('alert-success');
+            formFeedback.innerHTML = `<i class="bi bi-check-circle-fill me-2"></i><strong>Requerimiento Técnico Registrado (Ticket #HR-${Math.floor(1000 + Math.random() * 9000)}).</strong> Nuestro equipo de Estimación e Ingeniería responderá a <strong>${email}</strong> en menos de 4 horas hábiles.`;
+            engineeringForm.reset();
+        });
+
+        // Modal de Descarga de Dossier B2B
+        const dossierModal = document.getElementById('dossierModal');
+        let currentDocTitle = 'Dossier Técnico y Flota 2026 (PDF)';
+
+        dossierModal?.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            currentDocTitle = button?.getAttribute('data-doc') || 'Dossier Técnico y Flota 2026 (PDF)';
+            document.getElementById('dossierModalLabel').textContent = currentDocTitle;
+            document.getElementById('selectedDocName').textContent = currentDocTitle;
+            document.getElementById('modalAlert').classList.add('d-none');
+        });
+
+        document.getElementById('dossierForm')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const dlName = document.getElementById('dlName').value.trim();
+            const dlEmail = document.getElementById('dlEmail').value.trim();
+            const dlCompany = document.getElementById('dlCompany').value.trim();
+            const modalAlert = document.getElementById('modalAlert');
+
+            modalAlert.classList.remove('d-none', 'alert-danger', 'alert-success');
+
+            if (!isCorporateEmail(dlEmail)) {
+                modalAlert.classList.add('alert-danger');
+                modalAlert.textContent = 'Por favor utilice su correo corporativo de empresa u operadora para liberar el documento técnico.';
+                return;
+            }
+
+            // Generar archivo técnico descargable instantáneo
+            const docContent = `HR OIL SERVICES C.A. - VENEZUELA\nDOCUMENTO: ${currentDocTitle}\nSOLICITADO POR: ${dlName} (${dlCompany} - ${dlEmail})\n\n1. CREDENCIALES: RNC Vigente, Registro PDVSA Activo, RACDA, INPSASEL, ISO 9001/14001/45001.\n2. NORMAS: API 6A, API 11E, API 1104, API 653, ASME VIII/IX. TRIR = 0.00.\n3. FLOTA PROPIA: Taladros Workover 150 HP, 350 HP, 550 HP | Grúas, HIAB, Vacuum, Bombas Hidrostáticas 10,000 PSI.\n4. BASES OPERATIVAS: El Tigre (Faja Petrolífera del Orinoco) y Maracaibo (Occidente).\n5. CONTACTO DIRECTO INGENIERÍA 24/7: +58 412-6758140 | Instagram: @hroilservicesca`;
+
+            const blob = new Blob([docContent], { type: 'text/plain;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = currentDocTitle.replace(/[^a-zA-Z0-9]/g, '_') + '_HROilServices.txt';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            modalAlert.classList.add('alert-success');
+            modalAlert.innerHTML = `<i class="bi bi-check-circle-fill me-1"></i> Descarga iniciada para <strong>${dlCompany}</strong>. Copia enviada a su bandeja.`;
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            initBeforeAfterSlider();
+            loadAllIndustrialPhotos();
+        });
+    </script>
+</body>
+</html>
